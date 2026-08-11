@@ -1,0 +1,6 @@
+{
+  "name": "SIMED - Pindamonhangaba",
+  "description": "SIMED — Sistema de Monitoramento e Indicadores da Educação Municipal da Prefeitura Municipal de Pindamonhangaba, desenvolvido pela Secretaria Municipal de Educação | GT — Grupo de Trabalho de Indicadores e Equidade Educacional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
